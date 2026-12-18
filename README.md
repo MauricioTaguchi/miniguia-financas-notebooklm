@@ -57,6 +57,8 @@ Se a compra puder esperar e o preço ficar igual, dá para separar R$ 300 por m�
 
 Com Python 3, rode `python tests/test_budget_snapshot.py` na pasta do projeto. O teste lê os valores salvos no arquivo original e refaz as contas do exemplo. Se mudar os números para estudar outro cenário, guarde a cópia original para essa conferência.
 
+Com o LibreOffice Calc instalado, rode `python -B -m unittest discover -s tests -v` para recalcular seis variações em cópias temporárias. Por exemplo, quando a renda cai R$ 190, o saldo do segundo mês deve ser zero. Se a compra for paga em uma única parcela, a planilha não deve cobrar outra no mês seguinte.
+
 ## Onde conferir
 
 Usei o *Caderno de Educação Financeira – Gestão de Finanças Pessoais*, do Banco Central do Brasil. Os links abrem o PDF na página indicada.

@@ -53,6 +53,10 @@ Se a compra puder esperar e o preço ficar igual, dá para separar R$ 300 por m�
 
 </details>
 
+## Como conferir a planilha
+
+Com Python 3, rode `python tests/test_budget_snapshot.py` na pasta do projeto. O teste lê os valores salvos no arquivo original e refaz as contas do exemplo. Se mudar os números para estudar outro cenário, guarde a cópia original para essa conferência.
+
 ## Onde conferir
 
 Usei o *Caderno de Educação Financeira – Gestão de Finanças Pessoais*, do Banco Central do Brasil. Os links abrem o PDF na página indicada.
